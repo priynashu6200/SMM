@@ -321,7 +321,7 @@ MIT License
 
 ## 👨‍💻 Author
 
-**Rajan Singh**  
+*Priyanshu Kumar**  
 (Frontend Developer)
 
 **Aditya Singh**
